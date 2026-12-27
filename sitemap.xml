@@ -1,0 +1,9 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for chapter in site.chapters %}
+  <sitemap><loc>{{ site.url }}/{{ chapter.url }}/sitemap.xml</loc></sitemap>
+{% endfor %}
+</sitemapindex>

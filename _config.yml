@@ -64,6 +64,8 @@ chapters:
    url: git
  - title: VS Code
    url: vscode
+ - title: SVG
+   url: svg
  - title: Figma
    url: figma
  - title: Processus
@@ -84,6 +86,10 @@ chapters:
    url: portfolio   
  - title: Outils
    url: outils
+ - title: E-mail
+   url: email
+ - title: Découpe et gravure laser
+   url: laser
  - title: Divers
    url: divers
 

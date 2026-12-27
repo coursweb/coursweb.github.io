@@ -62,6 +62,8 @@ chapters:
    url: wp
  - title: Git
    url: git
+ - title: VS Code
+   url: vscode
  - title: Figma
    url: figma
  - title: Processus
